@@ -1,0 +1,17 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+p {
+  color: rgb(82, 82, 82);
+  transition: all 200ms ease;
+  background-color: aqua;
+  width: 100px;
+}
+
+p:hover {
+  translate: 5px;
+  color: black;
+}

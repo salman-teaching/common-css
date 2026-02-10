@@ -1,0 +1,28 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-color: white;
+  --text-color: black;
+  --common-padding: 0 140px;
+  --primary-font: Arial;
+}
+
+/* change --> dark --> --bg-color : black */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: black;
+    --text-color: white;
+  }
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  padding: var(--common-padding);
+  font-family: var(--primary-font);
+}
